@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nea & Lina</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="lightbox.min.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/css/all.min.css"
+      integrity="sha512-YWzhKL2whUzgiheMoBFwW8CKV4qpHQAEuvilg9FAn5VJUDwKZZxkJNuGM4XkWuk94WCrrwslk8yWNGmY1EduTA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="page-transition">
+    <input type="checkbox" id="menu-toggle" />
+
+    <!-- Hamburger -->
+    <label for="menu-toggle" class="menu-btn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <!-- Overlay -->
+    <nav class="overlay">
+      <ul>
+        <li>
+          <label for="menu-toggle" onclick="location.href = 'index.html'"
+            >ទំព័រដើម</label
+          >
+        </li>
+        <li>
+          <label for="menu-toggle" onclick="location.href = '#home'"
+            >សូមគោរពអញ្ជើញ</label
+          >
+        </li>
+        <li>
+          <label for="menu-toggle" onclick="location.href = '#location'"
+            >ទីតាំង</label
+          >
+        </li>
+        <li>
+          <label for="menu-toggle" onclick="location.href = '#schedule'"
+            >កម្មវិធី</label
+          >
+        </li>
+        <li>
+          <label for="menu-toggle" onclick="location.href = '#gall'"
+            >វិចិត្រសាល</label
+          >
+        </li>
+        <li>
+          <label for="menu-toggle" onclick="location.href = '#count_time'"
+            >Countdown</label
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Audio play -->
+    <audio autoplay loop>
+      <source
+        src="audio/OLICA - ភជបនសសយ - NISAI (ft. KZ) Long & Chan (Official Lyric Video).mp3"
+      />
+    </audio>
+
+    <!-- Animation -->
+    <div class="animation">
+      <div class="sakura s1"></div>
+      <div class="sakura s2"></div>
+      <div class="sakura s3"></div>
+      <div class="sakura s4"></div>
+      <div class="sakura s5"></div>
+      <div class="sakura s6"></div>
+    </div>
+
+    <section class="one" id="home">
+      <div class="invitation reveal delay-1">
+        <h2>សិរីមង្គលអាពាហ៍ពិពាហ៍</h2>
+        <div class="parents">
+          <div>
+            <p>
+              <span class="font1">លោក</span>
+              <span class="font2">មុឹម និត</span>
+            </p>
+            <p>
+              <span class="font1">លោកស្រី</span>
+              <span class="font2">គឹម សុគន់</span>
+            </p>
+          </div>
+          <div>
+            <p>
+              <span class="font1">លោក</span>
+              <span class="font2">អ៊ិន ណាគ្រី</span>
+            </p>
+            <p>
+              <span class="font1">លោកស្រី</span>
+              <span class="font2">វ៉ា ឡៃគាំង</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="title">មានកិត្តិយសសូមគោរពអញ្ជើញ</div>
+
+        <p class="description">
+          ឯកឧត្ដម លោកជំទាវ លោក​ លោកស្រី អ្នកនាងកញ្ញា​ ចូលរួមជាអធិបតី
+          និងជាភ្ញៀវកិត្តិយស ដើម្បីប្រសិទ្ធ​​ពរជ័យ សិរីសួស្ដី ជ័យមង្គល
+          ក្នុងពិធីរៀបអាពាហ៍ពិពាហ៍ កូនប្រុស កូនស្រី របស់យើងខ្ញុំ
+        </p>
+
+        <div class="couple-row">
+          <div class="person">
+            <p class="name">កូនប្រុសនាម</p>
+            <p>និត​ ស៊ីនា</p>
+          </div>
+
+          <div class="center-monogram">
+            <img src="img/logo03.png" alt="logo" />
+          </div>
+
+          <div class="person">
+            <p class="name">កូនស្រីនាម​</p>
+            <p class="">អ៊ិន លីណា</p>
+          </div>
+        </div>
+
+        <p class="details">
+          ពិធីមង្គលការ នៅថ្ងៃទី ១៤ ខែ មីនា ឆ្នាំ ២០២៦<br />
+          វេលាម៉ោង ០៥:០០ នាទី ល្ងាច<br />
+          ផ្ទះសំណាក់អាស៊ាន​ ស្រុកមេមត់ ខេត្តត្បូងឃ្មុំ
+        </p>
+        <a
+          id="location"
+          href="https://maps.app.goo.gl/bMLymaq6osU4kmoHA"
+          target="_blank"
+          class="map-btn"
+        >
+          📍 បើកទីតាំងក្នុង Google Map
+        </a>
+      </div>
+    </section>
+
+    <!-- Groom & Bride -->
+    <section class="two" id="groom_bride">
+      <div class="card">
+        <!-- Floating flowers -->
+        <img src="img/flower_1.png" class="float f1" alt="" />
+        <img src="img/flower_1.png" class="float f2" alt="" />
+        <img src="img/flower_3.png" class="float f3" alt="" />
+
+        <!-- Groom top left -->
+        <div class="groom-section reveal delay-1">
+          <div class="person1">
+            <div class="photo-frame">
+              <img src="img/groom.jpg" alt="" />
+            </div>
+            <div class="label">
+              <div class="name1">និត<br />ស៊ីនា</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- & Symbol -->
+        <div class="ampersand reveal delay-2">&</div>
+
+        <!-- Bride bottom right -->
+        <div class="bride-section reveal delay-3">
+          <div class="person1">
+            <div class="label">
+              <div class="name1">អុិន<br />លីណា</div>
+            </div>
+            <div class="photo-frame">
+              <img src="img/bride.jpg" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Schedule -->
+    <section class="three" id="schedule">
+      <div class="agenda-container">
+        <div class="agenda-content">
+          <h1 class="reveal">កម្មវិធីមង្គលអាពាហ៍ពិពាហ៍</h1>
+
+          <h2 class="reveal">ថ្ងៃសុក្រ ទី១៣ ខែមីនា ឆ្នាំ២០២៦</h2>
+          <!-- <p class="location">At the Premier Sensok Center (Building H)</p> -->
+
+          <div class="schedule reveal delay-1">
+            <div class="pelea">
+              <p class="hour"><strong>ម៉ោង​ ១៣:៣០</strong></p>
+              <p>ជួបជុំភ្ញៀវកិត្តិយសទាំងអស់</p>
+            </div>
+
+            <div class="pelea">
+              <p class="hour"><strong>ម៉ោង​ ១៥:០០</strong></p>
+              <p>ពិធីសែនក្រុងពាលី</p>
+            </div>
+
+            <div class="pelea">
+              <p class="hour"><strong>ម៉ោង​ ១៦:០០</strong></p>
+              <p>ពិធីសូត្រមន្ដ ចម្រើនព្រះបរិត្ត</p>
+            </div>
+
+            <div class="pelea">
+              <p class="hour"><strong>ម៉ោង​ ១៨:០០</strong></p>
+              <p>ពិធីជាវខាន់ស្លា</p>
+            </div>
+          </div>
+
+          <img src="img/download__11.png" alt="" />
+
+          <h2>ថ្ងៃសៅរ៏ ទី១៤ ខែមីនា ឆ្នាំ២០២៦</h2>
+
+          <div class="schedule reveal delay-2">
+            <div class="pelea">
+              <p class="hour"><strong>ម៉ោង​ ០៦:៣០</strong></p>
+              <p>ជួបជុំភ្ញៀវកិត្តិយសរៀបចំហែជំនូន</p>
+            </div>
+
+            <div class="pelea">
+              <p class="hour"><strong>ម៉ោង​ ០៧:០០</strong></p>
+              <p>ពិធីហែរជំនូន (កំណត់)</p>
+            </div>
+
+            <div class="pelea">
+              <p class="hour"><strong>ម៉ោង​ ០៧:៣០</strong></p>
+              <p>
+                អ្នកមហាទាំងបីនិយាយជើងការ <br />
+                ទទួលទានស្លាកំណត់ ពិធីរៀបរាប់ផ្លែឈើ
+              </p>
+            </div>
+
+            <div class="pelea">
+              <p class="hour"><strong>ម៉ោង​ ០៨:០០</strong></p>
+              <p>ពិធីបំពាក់ចិញ្ចៀន</p>
+            </div>
+
+            <div class="pelea">
+              <p class="hour"><strong>ម៉ោង​ ០៩:៣០</strong></p>
+              <p>ពិធីកាត់សក់បង្កក់សិរី</p>
+            </div>
+
+            <div class="pelea">
+              <p class="hour"><strong>ម៉ោង​ ១១:០០</strong></p>
+              <p>
+                ពិធីបើកវាំងនន ជូនផ្កាស្លា បង្វិលពពិល <br />
+                ផ្ទឹមចងដៃ បាចផ្កាស្លា ព្រះថោងតោងស្បៃ
+              </p>
+            </div>
+
+            <div class="pelea">
+              <p class="hour"><strong>ម៉ោង​ ១២:០០</strong></p>
+              <p>អញ្ជើញភ្ញៀវកិត្តិយសពិសារភោជនាហារពេលថ្ងៃត្រង់</p>
+            </div>
+
+            <div class="pelea">
+              <p class="hour"><strong>ម៉ោង​ ៥:០០</strong></p>
+              <p>
+                ទទួលបដិសណ្ធារកិច្ចភ្ញៀវកិត្តិយសពិសារ​
+                <br />ភោជនាហារពេលល្ងាចនៅផ្ទះសំណាក់អាស៊ាន
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" id="gall">
+      <div class="container">
+        <div class="heading reveal">
+          <h3>វិចិត្រសាល<span></span></h3>
+        </div>
+        <!-- item1 -->
+        <div class="item1">
+          <div class="mosaic-grid">
+            <div class="item small reveal delay-1">
+              <a href="img/18.jpg" data-lightbox="models" data-title="Caption1">
+                <img src="img/18.jpg" />
+              </a>
+            </div>
+            <div class="item small reveal delay-2">
+              <a href="img/2.jpg" data-lightbox="models" data-title="Caption2">
+                <img src="img/2.jpg" />
+              </a>
+            </div>
+            <div class="item wide reveal delay-3">
+              <a href="img/3.jpg" data-lightbox="models" data-title="Caption3">
+                <img src="img/3.jpg" />
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- item2 -->
+        <div class="item1">
+          <div class="mosaic-grid">
+            <div class="item small reveal delay-1">
+              <a href="img/1.jpg" data-lightbox="models" data-title="Caption4">
+                <img src="img/1.jpg" />
+              </a>
+            </div>
+            <div class="item small reveal delay-2">
+              <a href="img/20.jpg" data-lightbox="models" data-title="Caption5">
+                <img src="img/20.jpg" />
+              </a>
+            </div>
+            <div class="item wide reveal delay-3">
+              <a href="img/14.jpg" data-lightbox="models" data-title="Caption6">
+                <img src="img/14.jpg" />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- item3-->
+        <div class="item1">
+          <div class="mosaic-grid">
+            <div class="item small reveal delay-1">
+              <a href="img/4.jpg" data-lightbox="models" data-title="Caption7">
+                <img src="img/4.jpg" />
+              </a>
+            </div>
+            <div class="item small reveal delay-2">
+              <a href="img/5.jpg" data-lightbox="models" data-title="Caption8">
+                <img src="img/5.jpg" />
+              </a>
+            </div>
+            <div class="item wide reveal delay-3">
+              <a href="img/6.jpg" data-lightbox="models" data-title="Caption9">
+                <img src="img/6.jpg" />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- item4 -->
+        <div class="item1">
+          <div class="mosaic-grid">
+            <div class="item small reveal delay-1">
+              <a href="img/7.jpg" data-lightbox="models" data-title="Caption10">
+                <img src="img/7.jpg" />
+              </a>
+            </div>
+            <div class="item small reveal delay-2">
+              <a href="img/8.jpg" data-lightbox="models" data-title="Caption11">
+                <img src="img/8.jpg" />
+              </a>
+            </div>
+            <div class="item wide reveal delay-3">
+              <a href="img/9.jpg" data-lightbox="models" data-title="Caption12">
+                <img src="img/9.jpg" />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- item5 -->
+        <div class="item1">
+          <div class="mosaic-grid">
+            <div class="item small reveal delay-1">
+              <a
+                href="img/15.jpg"
+                data-lightbox="models"
+                data-title="Caption13"
+              >
+                <img src="img/15.jpg" />
+              </a>
+            </div>
+            <div class="item small reveal delay-2">
+              <a
+                href="img/16.jpg"
+                data-lightbox="models"
+                data-title="Caption14"
+              >
+                <img src="img/16.jpg" />
+              </a>
+            </div>
+            <div class="item wide reveal delay-3">
+              <a
+                href="img/17.jpg"
+                data-lightbox="models"
+                data-title="Caption15"
+              >
+                <img src="img/17.jpg" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="countdown-section2" id="count_time">
+      <div class="countdown-card2 reveal delay-1">
+        <div class="countdown-title2">រយៈពេលនៅសល់មុនថ្ងៃពិធីមង្គលការ</div>
+
+        <div class="countdown2">
+          <div class="time-box2">
+            <div class="time2" id="days">0</div>
+            <div class="label2">ថ្ងៃ</div>
+          </div>
+
+          <div class="time-box2">
+            <div class="time2" id="hours">0</div>
+            <div class="label2">ម៉ោង</div>
+          </div>
+
+          <div class="time-box2">
+            <div class="time2" id="minutes">0</div>
+            <div class="label2">នាទី</div>
+          </div>
+
+          <div class="time-box2">
+            <div class="time2" id="seconds">0</div>
+            <div class="label2">វិនាទី</div>
+          </div>
+        </div>
+
+        <div class="footer2">សូមអរគុណសម្រាប់ការចូលរួម</div>
+      </div>
+    </section>
+
+    <section class="apology">
+      <div class="countdown-card2 reveal delay-2">
+        <h1>សេចក្ដីថ្លែងអំណរគុណ និងសូមអភ័យទោស</h1>
+        <p>
+          យើងខ្ញុំជាមាតាបិតា កូនទាំងពីរ សូមថ្លែងអំណរគុណ យ៉ាងជ្រាលជ្រៅ
+          ចំពោះវត្តមាន ដ៏ឧត្តុង្គឧត្តមរបស់ សម្តេច ឯកឧត្តម លោកជំទាវ លោក​ លោកស្រី
+          អ្នកនាងកញ្ញា ដែលបាន អញ្ជើញចូលរួមជាកិត្តិយស
+          ក្នុងពិធីសិរីមង្គលអាពាហ៍ពិពាហ៍ កូនប្រុស កូនស្រី របស់យើងខ្ញុំ
+          នាពេលខាងមុខនេះ។ <br />យើងខ្ញុំសូមការខន្តីអភ័យទោស
+          ដែលពុំបានជូនលិខិតអញ្ជើញនេះដោយផ្ទាល់។
+          ដោយគារវកិច្ចដ៏ខ្ពង់ខ្ពស់ពីយើងខ្ញុំ។
+        </p>
+      </div>
+    </section>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
